@@ -1,0 +1,279 @@
+﻿id,課程,生詞,漢拼,英譯,越譯,緬譯,備註
+1,1-1,你好,nǐ hǎo,Hello,Xin chào,မင်္ဂလာပါ (main g la par),課文
+2,1-1,請問,qǐng wèn,Excuse me / May I ask...,Xin hỏi,မေးခွန်းမေးမယ် (may khun may me),課文
+3,1-1,叫,jiào,to be called,gọi,ခေါ်သည် ( khaw se),課文
+4,1-1,什麼,shén me,what,gì,ဘာ ( ba),課文
+5,1-1,名字,míng zì,name,tên,နာမည် (na me),課文
+6,1-1,什麼名字,shén me míng zì,What name?,Tên là gì?,နာမည်ဘယ်လိုခေါ်လဲ (na me be lou kaw le),課文
+7,1-1,我,wǒ,I / me,tôi,ငါ (nga) / ကျွန်တော် (kyun taw - m) / ကျွန်မ (kyun ma - f),課文
+8,1-1,你,nǐ,you,bạn,မင်း (min) / ခင်ဗျား (kin bya - m) / ရှင် (shin - f),課文
+9,1-1,呢,ne,(question particle),còn...?,လဲ (le),課文
+10,1-1,是,shì,to be,là,ဖြစ်သည် (pyit se),課文
+11,1-1,越南人,Yuè nán rén,Vietnamese person,người Việt Nam,ဗီယက်နမ်လူမျိုး (byet nam lu myo),課文
+12,1-1,他,tā,he / him,anh ấy / cô ấy,သူ (thu),課文
+13,1-1,誰,shéi,who,ai,ဘယ်သူ (be thu),課文
+14,1-1,美國人,Měi guó rén,American,người Mỹ,အမေရိကန်လူမျိုး (a may ri kan lu myo),課文
+15,1-1,謝謝,xiè xiè,Thank you,Cảm ơn,ကျေးဇူးတင်ပါတယ် (kye zu tin par te),課文
+16,1-1,很,hěn,very,rất,အရမ်း (a yan),課文
+17,1-1,高興,gāo xìng,happy,vui mừng,ပျော်ရွှင်သည် (pyaw shwin se),課文
+18,1-1,認識,rèn shi,to know / to meet,quen biết,သိကျွမ်းသည် (thi kywan se),課文
+19,1-1,不客氣,bú kè qì,You're welcome,Không có gì,ရပါတယ် (ya par te),課文
+20,1-1,是的,shì de,Yes,Vâng / Đúng vậy,ဟုတ်ကဲ့ (hote ke),補充
+21,1-1,臺灣人,Tái wān rén,Taiwanese person,người Đài Loan,ထိုင်ဝမ်လူမျိုး (htine wan lu myo),補充
+22,1-1,韓國人,Hán guó rén,Korean person,người Hàn Quốc,ကိုရီးယားလူမျိုး (ko ri ya lu myo),補充
+23,1-1,日本人,Rì běn rén,Japanese person,người Nhật Bản,ဂျပန်လူမျိုး (ja pan lu myo),補充
+24,1-2,姓,xìng,surname,họ,မျိုးနွယ်အမည် (myo nwe a me),課文
+25,1-2,日本,Rì běn,Japan,Nhật Bản,ဂျပန် (ja pan),課文
+26,1-2,喜歡,xǐ huan,to like,thích,ကြိုက်သည် (kyite se),課文
+27,1-2,喝,hē,to drink,uống,သောက်သည် (sout se),課文
+28,1-2,咖啡,kā fēi,coffee,cà phê,ကော်ဖီ (kaw pi),課文
+29,1-2,也,yě,also,cũng,လည်း (le),課文
+30,1-2,綠茶,lǜ chá,green tea,trà xanh,လက်ဖက်စိမ်းရေ (let pet sein yay),課文
+31,1-2,很好,hěn hǎo,very good,rất tốt,အရမ်းကောင်းတယ် (a yan koung te),課文
+32,1-2,對啊,duì a,That's right,Đúng vậy,ဟုတ်တာပေါ့ (hote ta paw),課文
+33,1-2,好喝,hǎo hē,delicious (drink),ngon (đồ uống),သောက်ကောင်းသည် (sout koung se),課文
+34,1-2,烏龍茶,wū lóng chá,oolong tea,trà ô long,အိုလုံးလက်ဖက်ရည် (o lone let pet yay),補充
+35,1-2,紅茶,hóng chá,black tea,trà đen,လက်ဖက်ရည် (let pet yay),補充
+36,1-2,可樂,kě lè,cola,cola,ကိုကာကိုလာ (ko ka ko la),補充
+37,1-2,英文,Yīng wén,English (language),tiếng Anh,အင်္ဂလိပ်စာ (in gleit sa),補充
+38,1-2,中文,Zhōng wén,Chinese (language),tiếng Trung,တရုတ်စာ (ta yote sa),補充
+39,1-2,跑步,pǎo bù,to run,chạy bộ,ပြေးသည် (pay se),補充
+40,1-2,游泳,yóu yǒng,to swim,bơi lội,ရေကူးသည် (ray ku se),補充
+41,1-2,小姐,xiǎo jiě,Miss / young lady,cô,အမျိုးသမီး (a myo thi mi),補充
+42,1-2,高興,gāo xìng,happy,vui,ပျော်သည် (pyaw se),補充
+43,2-1,都,dōu,all,đều,အားလုံး (a lone),課文
+44,2-1,幾,jǐ,how many?,mấy?,ဘယ်နှစ် (be hnit),課文
+45,2-1,點,diǎn,o'clock,giờ,နာရီ (na yi),課文
+46,2-1,幾點,jǐ diǎn,what time?,mấy giờ?,ဘယ်နှစ်နာရီလဲ (be hnit na yi le),課文
+47,2-1,該,gāi,should,nên,သင့်သည် (thin se),課文
+48,2-1,起床,qǐ chuáng,to get up,thức dậy,အိပ်ရာထသည် (eit ya hta se),課文
+49,2-1,媽媽,mā ma,mom,mẹ,အမေ (a may),課文
+50,2-1,鬧鐘,nào zhōng,alarm clock,đồng hồ báo thức,နှိုးစက်နာရီ (hnoe set na yi),課文
+51,2-1,壞,huài,broken,hỏng,ပျက်သည် (pyet se),課文
+52,2-1,沒有,méi yǒu,to not have,không có,မရှိပါ (ma shi par),課文
+53,2-1,聽到,tīng dào,to hear,nghe thấy,ကြားသည် (kya se),課文
+54,2-1,爸爸,bà ba,dad,bố / ba,အဖေ (a phay),課文
+55,2-1,哥哥,gē ge,older brother,anh trai,အစ်ကို (it ko),課文
+56,2-1,快,kuài,fast,nhanh,မြန်သည် (myan se),課文
+57,2-1,去,qù,to go,đi,သွားသည် (thwa se),課文
+58,2-1,洗臉,xǐ liǎn,to wash face,rửa mặt,မျက်နှာသစ်သည် (myet hna thit se),課文
+59,2-1,刷牙,shuā yá,to brush teeth,đánh răng,သွားတိုက်သည် (thwa tite se),課文
+60,2-1,好,hǎo,good / okay,tốt / được,ကောင်းသည် (koung se),課文
+61,2-1,的,de,(possessive particle),của,ရဲ့ (ye),課文
+62,2-1,馬上,mǎ shàng,immediately,ngay lập tức,ချက်ချင်း (chet chin),課文
+63,2-1,今天,jīn tiān,today,hôm nay,ဒီနေ့ (di nay),課文
+64,2-1,上課,shàng kè,to go to class / have class,đi học,စာသင်ခြင်း (sa thin chin),課文
+65,2-1,快點,kuài diǎn,hurry up,nhanh lên,မြန်မြန်လုပ်ပါ (myan myan loat par),課文
+66,2-1,還有,hái yǒu,also have / still have,còn có,ပြီးရင် (pi yin),課文
+67,2-1,一個,yí gè,one (piece/unit),một cái,တစ်ခု (tit khu),課文
+68,2-1,小時,xiǎo shí,hour,tiếng đồng hồ,နာရီ (na yi),課文
+69,2-1,家,jiā,home,nhà,အိမ် (ain),課文
+70,2-1,家人,jiā rén,family (members),gia đình,မိသားစု (mi tha zu),補充
+71,2-1,姐姐,jiě jie,older sister,chị gái,အစ်မ (it ma),補充
+72,2-1,妹妹,mèi mei,younger sister,em gái,ညီမ (nyi ma),補充
+73,2-1,弟弟,dì di,younger brother,em trai,ညီ (nyi),補充
+74,2-1,兄弟,xiōng dì,brothers,anh em trai,မောင်နှမ (maung hna ma),補充
+75,2-1,我們,wǒ men,we / us,chúng tôi,ကျွန်တော်တို့ (kyun taw do),補充
+76,2-1,你們,nǐ men,you (plural),các bạn,မင်းတို့ (min do),補充
+77,2-1,他們,tā men,they / them,họ,သူတို့ (thu do),補充
+78,2-1,您,nín,you (formal),ngài (formal you),မင်း (min) / ခင်ဗျား (kin bya - m) / ရှင် (shin - f),補充
+79,2-1,分,fēn,minute,phút,မိနစ် (mi nit),補充
+80,2-1,個,gè,(general measure word),cái,ခု (khu),補充
+81,2-1,餐,cān,meal,bữa ăn,ထမင်းဝိုင်း (hta min wine),補充
+82,2-1,早餐,zǎo cān,breakfast,bữa sáng,မနက်စာ (ma net sa),補充
+83,2-1,午餐,wǔ cān,lunch,bữa trưa,နေ့လယ်စာ (nay le sa),補充
+84,2-1,晚餐,wǎn cān,dinner,bữa tối,ညစာ (nya sa),補充
+85,2-1,渴,kě,thirsty,khát,ရေဆာသည် (ray hsa se),補充
+86,2-1,三明治,sān míng zhì,sandwich,bánh sandwich,ဆန်းဒဝစ်ချ် (sun dwit),補充
+87,2-1,漢堡,hàn bǎo,hamburger,bánh hamburger,ဟမ်ဘာဂါ (han ba ga),補充
+88,2-1,眼鏡,yǎn jìng,glasses,kính đeo mắt,မျက်မှန် (myet hman),補充
+89,2-1,桌子,zhuō zi,table,cái bàn,စားပွဲ (za pwe),補充
+90,2-1,青菜,qīng cài,vegetables,rau xanh,ဟင်းသီးဟင်းရွက် (hin thi hin ywet),補充
+91,2-2,要,yào,to want,muốn,လိုချင်သည် (lo chin se),課文
+92,2-2,牛奶,niú nǎi,milk,sữa,နို့ (no),課文
+93,2-2,還是,hái shi,or,hay là,ဒါမှမဟုတ် (da hma ma hote),課文
+94,2-2,茶,chá,tea,trà,လက်ဖက်ရည် (let pet yay),課文
+95,2-2,還有,hái yǒu,and also,và còn,ပြီးတော့ (pi yaw),課文
+96,2-2,吃完,chī wán,to finish eating,ăn xong,စားပြီးသည် (sa pi se),課文
+97,2-2,一杯,yì bēi,one cup,một cốc,တစ်ခွက် (tit kwet),課文
+98,2-2,蘋果,píng guǒ,apple,quả táo,ပန်းသီး (pan thi),課文
+99,2-2,沒,méi,not,không,မဟုတ်ပါ (ma hote par),課文
+100,2-2,現在,xiàn zài,now,bây giờ,အခု (a khu),課文
+101,2-2,是,shì,is,là,ဖြစ်သည် (pyit se),課文
+102,2-2,七點,qī diǎn,seven o'clock,bảy giờ,ခုနှစ်နာရီ (khu hnit na yi),課文
+103,2-2,半,bàn,half,rưỡi,ခွဲ (khwe),課文
+104,2-2,早上,zǎo shang,morning,sáng,မနက် (ma net),補充
+105,2-2,上午,shàng wǔ,morning,buổi sáng,မနက်ခင်း (ma net khin),補充
+106,2-2,中午,zhōng wǔ,noon,trưa,မွန်းတည့် (mone te),補充
+107,2-2,下午,xià wǔ,afternoon,chiều,မွန်းလွဲ (mone lwe),補充
+108,2-2,晚上,wǎn shang,evening/night,tối,ည (nya),補充
+109,2-2,個,gè,(measure word),cái,ခု (khu),補充
+110,2-2,本,běn,(measure word for books),quyển (sách),အုပ် (ote),補充
+111,2-2,張,zhāng,(measure word for flat objects),tờ / tấm,ချပ် (chet),補充
+112,2-2,杯,bēi,cup,cốc,ခွက် (kwet),補充
+113,2-2,片,piàn,slice,lát,ပြား (pya),補充
+114,2-2,條,tiáo,(measure word for long things),cái (cho đồ dài),ခု (khu) / လုံး (lone),補充
+115,3-1,家庭,jiā tíng,family,gia đình,မိသားစု (mi tha zu),課文
+116,3-1,聚會,jù huì,gathering,tụ họp,စုရုံးခြင်း (su yone chin),課文
+117,3-1,可以,kě yǐ,can / may,có thể,ရသည် (ya se),課文
+118,3-1,牛肉,niú ròu,beef,thịt bò,အမဲသား (a me tha),課文
+119,3-1,麵,miàn,noodles,mì,ခေါက်ဆွဲ (khout swe),課文
+120,3-1,一定,yí dìng,definitely,nhất định,သေချာပေါက် (thay kya pout),課文
+121,3-1,會,huì,will / can,sẽ / có thể,မယ် (me),課文
+122,3-1,真,zhēn,really,thật,တကယ် (ta ke),課文
+123,3-1,好吃,hǎo chī,delicious,ngon,စားကောင်းသည် (sa koung se),課文
+124,3-1,碗,wǎn,bowl,bát,ပန်းကန် (pan kan),課文
+125,3-1,可是,kě shì,but,nhưng,ဒါပေမယ့် (da pa me),課文
+126,3-1,昨天,zuó tiān,yesterday,hôm qua,မနေ့က (ma nay ka),課文
+127,3-1,餐廳,cān tīng,restaurant,nhà hàng,စားသောက်ဆိုင် (sa thout hsine),課文
+128,3-1,小籠包,xiǎo lóng bāo,soup dumplings,bánh bao tiểu long,ရှောင်လုံဘော့ (shaung lone bawt),課文
+129,3-1,小吃,xiǎo chī,snack,đồ ăn nhẹ,သွားရည်စာ (thwa yay za),課文
+130,3-1,臭豆腐,chòu dòu fu,stinky tofu,đậu phụ thối,ပျောက်ပျက်တိုဖူး (pyout pyet to hpu),課文
+131,3-1,這麼,zhè me,so / this,như thế này,ဒီလို (di lo),課文
+132,3-1,湯,tāng,soup,canh / súp,ဟင်းရည် (hin yay),課文
+133,3-1,食物,shí wù,food,thức ăn,အစားအစာ (a sa a sa),課文
+134,3-1,少,shǎo,few / little,ít,နည်းသည် (ne se),課文
+135,3-1,太好了,tài hǎo le,Great!,Tuyệt quá!,အရမ်းကောင်းတယ် (a yan koung te),課文
+136,3-2,到,dào,to arrive,đến,ရောက်သည် (rout se),課文
+137,3-2,客氣,kè qì,polite,khách sáo,ရိုင်းပျခြင်း (rine pya chin),課文
+138,3-2,看起來,kàn qǐ lái,looks like,trông có vẻ,ကြည့်ရတာ (kji ya ta),課文
+139,3-2,喜歡,xǐ huan,to like,thích,ကြိုက်သည် (kyite se),課文
+140,3-2,有名,yǒu míng,famous,nổi tiếng,နာမည်ကြီး (na me kji),課文
+141,3-2,店,diàn,shop,cửa hàng,ဆိုင် (hsine),課文
+142,3-2,有一點,yǒu yì diǎn,a little bit,có một chút,နည်းနည်းရှိတယ် (ne ne shi te),課文
+143,3-2,鹹,xián,salty,mặn,ငန်သည် (ngan se),課文
+144,3-2,說,shuō,to say,nói,ပြောသည် (pyaw se),課文
+145,3-2,不錯,bú cuò,not bad,không tệ,သိပ်မဆိုးဘူး (thite ma so bu),課文
+146,3-2,做飯,zuò fàn,to cook,nấu cơm,ထမင်းချက်သည် (hta min chet se),課文
+147,3-2,教,jiāo,to teach,dạy,သင်ပေးသည် (thin pay se),課文
+148,3-2,甜點,tián diǎn,dessert,món tráng miệng,အချိုပွဲ (a cho pwe),課文
+149,3-2,點心,diǎn xīn,dim sum / snack,điểm sâm,သွားရည်စာ (thwa yay za),課文
+150,3-2,朋友,péng you,friend,bạn bè,မိတ်ဆွေ (mit sway),課文
+151,3-2,辣,là,spicy,cay,စပ်သည် (sit se),課文
+152,3-2,甜,tián,sweet,ngọt,ချိုသည် (cho se),課文
+153,3-2,苦,kǔ,bitter,đắng,ခါးသည် (ka se),課文
+154,3-2,酸,suān,sour,chua,ချဉ်သည် (chin se),課文
+155,3-2,筷子,kuài zi,chopsticks,đũa,တူ (tu),課文
+156,3-2,盤子,pán zi,plate,đĩa,ပန်းကန် (pan kan),課文
+157,3-2,湯匙,tāng chí,spoon,thìa,ဇွန်း (zun),課文
+158,3-2,學,xué,to learn,học,သင်ယူသည် (thin yu se),課文
+159,3-2,學習,xué xí,to study,học tập,စာသင်ယူခြင်း (sa thin yu chin),課文
+160,3-2,開心,kāi xīn,happy,vui vẻ,ပျော်ရွှင်သည် (pyaw shwin se),補充
+161,4-1,週末,zhōu mò,weekend,cuối tuần,"စနေ၊ တနင်္ဂနွေ (sa nay, ta nin ga nway)",課文
+162,4-1,臺南,Tái nán,Tainan,Đài Nam,ထိုင်နန် (htine nan),課文
+163,4-1,旅行,lǚ xíng,to travel,du lịch,ခရီးထွက်ခြင်း (kha yi thwet chin),課文
+164,4-1,同學,tóng xué,classmate,bạn học,အတန်းဖော် (a tan paw),課文
+165,4-1,玩,wán,to play,chơi,ဆော့သည် (saw se),課文
+166,4-1,風景,fēng jǐng,scenery,phong cảnh,ရှုခင်းသာယာမှု (shu khin tha ya hmu),課文
+167,4-1,又,yòu,again / and,lại,ထပ်ပြီး (htat pi),課文
+168,4-1,漂亮,piào liang,pretty,xinh đẹp,လှသည် (hla se),課文
+169,4-1,特別,tè bié,special,đặc biệt,အထူး (a htu),課文
+170,4-1,古代,gǔ dài,ancient times,thời cổ đại,ရှေးခေတ် (shay khet),課文
+171,4-1,坐,zuò,to sit,ngồi,ထိုင်သည် (htine se),課文
+172,4-1,火車,huǒ chē,train,tàu hỏa,ရထား (ya hta),課文
+173,4-1,高鐵,gāo tiě,high-speed rail,tàu cao tốc,အမြန်ရထား (a myan ya hta),課文
+174,4-1,鐘頭,zhōng tóu,hour,tiếng đồng hồ,နာရီ (na yi),課文
+175,4-1,小時,xiǎo shí,hour,giờ,နာရီ (na yi),課文
+176,4-1,比較,bǐ jiào,to compare / relatively,so sánh / tương đối,နှိုင်းယှဉ်ခြင်း (hnine shin chin),課文
+177,4-1,快,kuài,fast,nhanh,မြန်သည် (myan se),課文
+178,4-1,舒服,shū fu,comfortable,thoải mái,သက်တောင့်သက်သာ (tet oun tha sa),課文
+179,4-1,慢,màn,slow,chậm,နှေးသည် (hnay se),課文
+180,4-1,欣賞,xīn shǎng,to appreciate,thưởng thức,နှစ်သက်ခြင်း (hnit thet chin),課文
+181,4-1,袋子,dài zi,bag,túi,အိတ် (ate),課文
+182,4-1,放,fàng,to put,đặt / để,ထားသည် (hta se),課文
+183,4-1,車站,chē zhàn,station,bến xe / ga,ဘူတာရုံ (buhta yone),課文
+184,4-1,對面,duì miàn,opposite,đối diện,ရင်ပြင် (yin pyin),課文
+185,4-1,商店,shāng diàn,shop,cửa hàng,ဆိုင် (hsine),課文
+186,4-1,水,shuǐ,water,nước,ရေ (ray),課文
+187,4-1,零食,líng shí,snack,đồ ăn vặt,သွားရည်စာ (thwa yay za),課文
+188,4-1,時候,shí hou,time,lúc / khi,အချိန် (a chain),課文
+189,4-1,出發,chū fā,to depart,xuất phát,ထွက်ခွာသည် (htwet khwa se),課文
+190,4-1,地圖,dì tú,map,bản đồ,မြေပုံ (myay pone),課文
+191,4-1,照相機,zhào xiàng jī,camera,máy ảnh,ကင်မရာ (kin ma ra),課文
+192,4-1,相機,xiàng jī,camera,máy ảnh,ကင်မရာ (kin ma ra),課文
+193,4-1,往,wǎng,towards,về phía,ဆီသို့ (si do),課文
+194,4-1,照片,zhào piàn,photo,ảnh,ဓာတ်ပုံ (dat pone),課文
+195,4-1,相片,xiàng piàn,photo,ảnh,ဓာတ်ပုံ (dat pone),課文
+196,4-1,網路上,wǎng lù shang,on the internet,trên mạng,အင်တာနက်ပေါ်မှာ (in ta net paw hma),課文
+197,4-1,票,piào,ticket,vé,လက်မှတ် (let hmat),課文
+198,4-1,照相,zhào xiàng,to take a photo,chụp ảnh,ဓာတ်ပုံရိုက်သည် (dat pone rite se),補充
+199,4-1,網站,wǎng zhàn,website,trang web,ဝက်ဘ်ဆိုဒ် (wet site),補充
+200,4-1,上網,shàng wǎng,to go online,lên mạng,အင်တာနက်သုံးသည် (in ta net thone se),補充
+201,4-1,飛機,fēi jī,airplane,máy bay,လေယာဉ်ပျံ (lay yin pyin),補充
+202,4-1,飛機場,fēi jī chǎng,airport,sân bay,လေဆိပ် (lay hsite),補充
+203,4-1,機場,jī chǎng,airport,sân bay,လေဆိပ် (lay hsite),補充
+204,4-1,公共汽車,gōng gòng qì chē,public bus,xe buýt,ဘတ်စကား (bat sa ka),補充
+205,4-1,公車,gōng chē,bus,xe buýt,ဘတ်စကား (bat sa ka),補充
+206,4-1,蘋果,píng guǒ,apple,quả táo,ပန်းသီး (pan thi),補充
+207,4-1,香蕉,xiāng jiāo,banana,quả chuối,ငှက်ပျောသီး (hnget pyaw thi),補充
+208,4-1,貴,guì,expensive,đắt,ဈေးကြီးသည် (zay kji se),補充
+209,4-2,故宮博物院,Gù gōng Bó wù yuàn,National Palace Museum,Bảo tàng Cố Cung,နန်းတော်ပြတိုက် (nan taw pyite),課文
+210,4-2,捷運,jié yùn,MRT (metro),tàu điện ngầm,မြို့တွင်းရထား (myo twin ya hta),課文
+211,4-2,搭,dā,to take (transport),đi (phương tiện),စီးသည် (si se),課文
+212,4-2,轉,zhuǎn,to transfer,chuyển,လွှဲသည် (hlwe se),課文
+213,4-2,路口,lù kǒu,intersection,ngã tư,လမ်းဆုံ (lan zone),課文
+214,4-2,十字路口,shí zì lù kǒu,intersection,ngã tư,လမ်းဆုံ (lan zone),課文
+215,4-2,下車,xià chē,to get off (vehicle),xuống xe,ကားကနေဆင်းသည် (ka ka nay hsin se),課文
+216,4-2,計程車,jì chéng chē,taxi,taxi,တက်စီ (tet si),課文
+217,4-2,近,jìn,near,gần,နီးသည် (ni se),課文
+218,4-2,走路,zǒu lù,to walk,đi bộ,လမ်းလျှောက်သည် (lan shoute se),課文
+219,4-2,站,zhàn,station,trạm / ga,ဘူတာရုံ (buhta yone),補充
+220,4-2,捷運站,jié yùn zhàn,MRT station,ga tàu điện ngầm,မြို့တွင်းရထားဘူတာ (myo twin ya hta buhta),補充
+221,4-2,超級市場,chāo jí shì chǎng,supermarket,siêu thị,စူပါမားကတ် (su pa ma ket),補充
+222,4-2,遠,yuǎn,far,xa,ဝေးသည် (way se),補充
+223,4-2,汽車,qì chē,car,xe hơi,ကား (ka),補充
+224,4-2,馬路,mǎ lù,road,đường,လမ်း (lan),補充
+225,4-2,顆,kē,(measure word for small round things),(lượng từ cho vật tròn nhỏ),လုံး (lone),補充
+226,5-1,連假,lián jià,long holiday,kỳ nghỉ dài,ရှည်လျားသောအားလပ်ရက် (shay ya thau a lot yet),課文
+227,5-1,打算,dǎ suàn,to plan,dự định,စီစဉ်သည် (si zin se),課文
+228,5-1,臺東,Tái dōng,Taitung,Đài Đông,ထိုင်တုန် (htine tone),課文
+229,5-1,星期,xīng qí,week,tuần,သီတင်းတစ်ပတ် (thi tin ta pat),課文
+230,5-1,計畫,jì huà,plan,kế hoạch,အစီအစဉ် (a si a sin),課文
+231,5-1,好好地,hǎo hǎo de,properly,một cách tốt đẹp,သေသေချာချာ (thay thay kya kya),課文
+232,5-1,放鬆,fàng sōng,to relax,thư giãn,အနားယူသည် (a na yu de),課文
+233,5-1,夜市,yè shì,night market,chợ đêm,ညဈေး (nya zay),課文
+234,5-1,建議,jiàn yì,to suggest,đề nghị,အကြံပြုသည် (a kjan pyu se),課文
+235,5-1,逛,guàng,to stroll,đi dạo,လည်ပတ်သည် (le pat se),課文
+236,5-1,海,hǎi,sea,biển,ပင်လယ် (pin le),課文
+237,5-1,帶,dài,to bring,mang theo,ခေါ်ဆောင်သွားသည် (khaw hsoung thwa se),課文
+238,5-1,茶館,chá guǎn,tea house,quán trà,လက်ဖက်ရည်ဆိုင် (let pet yay hsine),課文
+239,5-1,當地,dāng dì,local,địa phương,ဒေသတွင်း (day tha twin),課文
+240,5-1,應該,yīng gāi,should,nên,သင့်တယ် (thin te),課文
+241,5-1,主意,zhǔ yì,idea,ý kiến,စိတ်ကူး (site ku),課文
+242,5-1,如果,rú guǒ,if,nếu,ဒီလိုဆို (di lo so),課文
+243,5-1,有空,yǒu kòng,to have free time,có thời gian rảnh,အချိန်ရှိသည် (a chain shi se),課文
+244,5-1,貓空,Māo kōng,Maokong,Mao Kong,မောင်ကွန် (maung kwin),課文
+245,5-1,聽說,tīng shuō,to hear of,nghe nói,ကြားသိရသည် (kya thi ya se),課文
+246,5-1,功課,gōng kè,homework,bài tập,အိမ်စာ (ain sa),課文
+247,5-1,完,wán,to finish,xong,ပြီးသည် (pi se),課文
+248,5-1,拍影片,pāi yǐng piàn,to film video,quay video,ဗီဒီယိုရိုက်ကူးသည် (bi di yo rite ku se),課文
+249,5-1,分享,fēn xiǎng,to share,chia sẻ,မျှဝေသည် (hmya way se),課文
+250,5-1,好好地吃,hǎo hǎo de chī,to eat properly,ăn uống tử tế,သေသေချာချာစားသည် (thay thay kya kya sa se),補充
+251,5-1,好好地說,hǎo hǎo de shuō,to speak properly,nói chuyện tử tế,သေသေချာချာပြောသည် (thay thay kya kya pyaw se),補充
+252,5-1,好好地玩,hǎo hǎo de wán,to have a good time,chơi đàng hoàng,သေသေချာချာဆော့သည် (thay thay kya kya saw se),補充
+253,5-1,好好地放鬆,hǎo hǎo de fàng sōng,to relax properly,thư giãn thoải mái,သေသေချာချာအနားယူသည် (thay thay kya kya a na yu se),補充
+254,5-1,特產,tè chǎn,local specialty,đặc sản,ဒေသထွက်ကုန် (day tha thwet kone),補充
+255,5-1,國小,guó xiǎo,elementary school,tiểu học,မူလတန်းကျောင်း (mu la tan kjaung),補充
+256,5-1,海邊,hǎi biān,seaside,bờ biển,ပင်လယ်ကမ်းခြေ (pin le kan chay),補充
+257,5-2,回國,huí guó,to return to one's country,về nước,နိုင်ငံပြန်သည် (nine ngan pyan se),課文
+258,5-2,回去,huí qù,to go back,về,ပြန်သွားသည် (pyan thwa se),課文
+259,5-2,機會,jī huì,opportunity,cơ hội,အခွင့်အရေး (a khwin a yay),課文
+260,5-2,希望,xī wàng,to hope,hy vọng,မျှော်လင့်သည် (hmyaw lint se),課文
+261,5-2,陪伴,péi bàn,to accompany,đi cùng,အတူပါသည် (a tu pa se),課文
+262,5-2,女朋友,nǚ péng you,girlfriend,bạn gái,ချစ်သူမ (chit thu ma),課文
+263,5-2,要是,yào shi,if,nếu như,အကယ်၍ (a ke yway),課文
+264,5-2,可能,kě néng,possible,có thể,ဖြစ်နိုင်သည် (pyit nine se),課文
+265,5-2,已經,yǐ jīng,already,đã,ပြီးသွားပြီ (pi thwa pi),課文
+266,5-2,總是,zǒng shì,always,luôn luôn,အမြဲတမ်း (a mye tan),課文
+267,5-2,美食,měi shí,delicious food,ẩm thực ngon,အရသာရှိသောအစားအစာ (a ya tha shi thau a sa a sa),課文
+268,5-2,熱鬧,rè nao,lively,nhộn nhịp,စည်ကားသိုက်မြိုက်သည် (si ka thite myite se),課文
+269,5-2,平常,píng cháng,usually,bình thường,ပုံမှန် (pone mhan),課文
+270,5-2,中國菜,Zhōng guó cài,Chinese food,món Trung Quốc,တရုတ်အစားအစာ (ta yote a sa a sa),課文
+271,5-2,越南菜,Yuè nán cài,Vietnamese food,món Việt Nam,ဗီယက်နမ်အစားအစာ (byet nam a sa a sa),課文
+272,5-2,享受,xiǎng shòu,to enjoy,thưởng thức,ခံစားသည် (khan sa se),課文
+273,5-2,風味,fēng wèi,flavor,hương vị,အရသာ (a ya tha),課文
+274,5-2,聊天,liáo tiān,to chat,tán gẫu,စကားပြောသည် (sa ka pyaw se),課文
+275,5-2,經歷,jīng lì,experience,trải nghiệm (qua),အတွေ့အကြုံ (a twe a kyone),課文
+276,5-2,留下,liú xià,to leave behind,để lại,ချန်ထားသည် (chan hta se),補充
+277,5-2,美好,měi hǎo,beautiful / wonderful,tốt đẹp,လှပသည် (hla pa se),補充
+278,5-2,回憶,huí yì,memory,ký ức,မှတ်ဉာဏ် (hmat nyan),補充
